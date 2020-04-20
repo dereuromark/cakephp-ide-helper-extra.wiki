@@ -1,4 +1,4 @@
-## CakePHP version map
+## Version map
 
 | IdeHelperExtra plugin | branch | CakePHP core | PHP min |
 | --- | --- | --- | --- |
